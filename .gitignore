@@ -1,0 +1,85 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+*.log
+
+# Env
+.env
+.env.*.local
+*.env
+*.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/.turbo/
+
+# Hardhat
+backend/cache/
+backend/artifacts/
+backend/fhevmTemp/
+
+# Coverage
+coverage/
+
+# Videos and large binaries
+demo.mp4
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Next.js
+.next/
+out/
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Build outputs
+dist/
+build/
+
+# Hardhat (backend)
+backend/artifacts/
+backend/cache/
+backend/typechain/
+
+# Logs
+logs/
+*.log
+**/*.log
+
+

@@ -1,0 +1,31 @@
+{
+  "name": "cardpairing-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "clean": "rimraf .next",
+    "dev:mock": "node ./scripts/is-hardhat-node-running.mjs && npm run clean && npm run genabi && next dev --turbopack",
+    "dev": "npm run clean && npm run genabi && next dev --turbopack",
+    "build": "npm run genabi && next build",
+    "start": "next start",
+    "genabi": "node ./scripts/genabi.mjs"
+  },
+  "dependencies": {
+    "@zama-fhe/relayer-sdk": "0.2.0",
+    "idb": "^8.0.3",
+    "next": "^15.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@fhevm/mock-utils": "0.1.0",
+    "@types/node": "^20.12.12",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.3"
+  }
+}
+
+

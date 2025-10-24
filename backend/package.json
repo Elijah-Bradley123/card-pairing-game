@@ -1,0 +1,33 @@
+{
+  "name": "cardpairing-backend",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "clean": "rimraf artifacts cache deployments",
+    "compile": "hardhat compile",
+    "deploy": "hardhat deploy --network localhost",
+    "deploy:sepolia": "hardhat deploy --network sepolia",
+    "typechain": "hardhat typechain",
+    "build": "npm run compile && npm run typechain"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "@fhevm/hardhat-plugin": "^0.1.0",
+    "@fhevm/solidity": "^0.8.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "@nomicfoundation/hardhat-verify": "^2.0.10",
+    "@typechain/hardhat": "^9.1.0",
+    "ethers": "^6.13.2",
+    "hardhat": "^2.22.18",
+    "hardhat-deploy": "^0.12.4",
+    "hardhat-gas-reporter": "^2.2.2",
+    "rimraf": "^6.0.1",
+    "solidity-coverage": "^0.8.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
+
+
